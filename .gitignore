@@ -97,4 +97,7 @@ generated/
 AGENTS.md
 gstack_skill_cheatsheet.md
 graphify-out/
+
+# env files (secrets) - restored after malware removed the rule
+!.env.example
 config.bat
